@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Local runtime data / secrets (DPAPI tokens live here)
+data/
+portable.flag
+config.json
+config.broken-*.json
+*.log
+
+# Local build and release artifacts
+.tmp/
+build/
+dist/
+*.zip
+*.exe
+*.spec
+CampusNetLoginProbe/
+校园网一键认证-便携版-*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
